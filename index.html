@@ -1,0 +1,163 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#fffdf8">
+    <title>HEY, YOU! — A Little Surprise</title>
+    <meta name="description" content="A little digital surprise made just for you.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="cursor-glow" aria-hidden="true"></div>
+    <div class="particles" id="particles" aria-hidden="true"></div>
+
+    <header class="site-header">
+        <a href="#welcome" class="brand">HEY, YOU<span>!</span></a>
+        <span class="header-note">A LITTLE DIGITAL SURPRISE ✦</span>
+    </header>
+
+    <main>
+        <section class="hero section" id="welcome">
+            <div class="hero-decoration decoration-one">✳</div>
+            <div class="hero-decoration decoration-two">✧</div>
+            <div class="hero-content reveal">
+                <span class="eyebrow">A SMALL SURPRISE FOR SOMEONE NEW</span>
+                <h1>Hey,<br><em>you!</em></h1>
+                <p>Well, look who's here. Someone made a tiny corner of the internet just for you.</p>
+                <button class="primary-button" id="startButton">LET'S EXPLORE <span>↗</span></button>
+                <div class="scroll-note">SCROLL A LITTLE <span>↓</span></div>
+            </div>
+            <div class="hero-stamp">MADE WITH<br>A LITTLE<br>EXTRA EFFORT</div>
+        </section>
+
+        <section class="intro section" id="intro">
+            <div class="section-inner reveal">
+                <span class="eyebrow">01 — A QUICK INTRODUCTION</span>
+                <h2>So, here's<br><em>the thing.</em></h2>
+                <div class="intro-copy">
+                    <p>We haven't known each other for ages. In fact, this friendship is still pretty new.</p>
+                    <p>But somehow, a few conversations, different languages and random little moments inspired me to make this.</p>
+                    <p>Nothing complicated. Just a tiny website to make you smile. <span class="inline-star">✦</span></p>
+                </div>
+                <div class="handwritten">Yes, I actually made a website. :)</div>
+            </div>
+        </section>
+
+        <section class="malayali section" id="malayali">
+            <div class="section-inner reveal">
+                <span class="eyebrow">02 — A SPECIAL CORNER</span>
+                <h2>Malayali<br><em>detected!</em></h2>
+                <p class="section-description">A few important observations about this newly discovered friendship.</p>
+                <div class="status-grid">
+                    <article class="status-card">
+                        <span class="status-number">01</span>
+                        <span class="status-icon">✳</span>
+                        <h3>Malayali detected</h3>
+                        <p>One hundred percent confirmed. No further investigation needed.</p>
+                        <span class="status-tag">CONFIRMED</span>
+                    </article>
+                    <article class="status-card">
+                        <span class="status-number">02</span>
+                        <span class="status-icon">⌁</span>
+                        <h3>Language loading</h3>
+                        <p>Malayalam communication skills currently under development.</p>
+                        <span class="status-tag">IN PROGRESS</span>
+                    </article>
+                    <article class="status-card">
+                        <span class="status-number">03</span>
+                        <span class="status-icon">♡</span>
+                        <h3>Friendship status</h3>
+                        <p>Recently started. Let's see where these conversations go.</p>
+                        <span class="status-tag">NEW CONNECTION</span>
+                    </article>
+                    <article class="status-card">
+                        <span class="status-number">04</span>
+                        <span class="status-icon">✧</span>
+                        <h3>Malayalam progress</h3>
+                        <p>Trying, practising, getting confused and trying again!</p>
+                        <span class="status-tag">WORK IN PROGRESS</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="quiz-section section" id="quiz">
+            <div class="section-inner reveal">
+                <span class="eyebrow">03 — TIME FOR A LITTLE QUIZ</span>
+                <h2>How much do<br><em>you know?</em></h2>
+                <p class="section-description">Eight little questions about me. Let's see how many you get right!</p>
+
+                <div class="quiz-panel" id="quizPanel">
+                    <div class="quiz-topline">
+                        <span id="questionLabel">QUESTION 01</span>
+                        <span id="questionCount">01 / 09</span>
+                    </div>
+                    <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+                    <div id="quizContent">
+                        <h3 id="questionText">When did we first meet?</h3>
+                        <div class="answer-grid" id="answerOptions">
+                            <button class="answer-option" data-answer="December 5">December 5</button>
+                            <button class="answer-option" data-answer="December 6">December 6</button>
+                            <button class="answer-option" data-answer="December 7">December 7</button>
+                            <button class="answer-option" data-answer="December 8">December 8</button>
+                        </div>
+                        <div id="dateResponse" class="date-response" hidden>
+                            <p>HAHAHA! 😂 I ALSO DON'T KNOW! If you remember, type the date below!</p>
+                            <input type="text" id="meetingDate" placeholder="Type the date here...">
+                            <button class="primary-button" id="submitDate">SUBMIT DATE ↗</button>
+                        </div>
+                    </div>
+                    <div class="quiz-footer">
+                        <span>NO PRESSURE. JUST HAVE FUN.</span>
+                        <span>✦</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="message-section section" id="message">
+            <div class="section-inner reveal">
+                <span class="eyebrow">04 — A LITTLE MESSAGE</span>
+                <div class="message-ornament">“</div>
+                <h2>Different languages.<br>Random conversations.<br><em>One new friendship.</em></h2>
+                <p>Sometimes the nicest little surprises come from people we haven't known for very long. Here's to more conversations, more laughter and hopefully fewer language misunderstandings!</p>
+                <div class="message-signature">— From the person who made this little website ♡</div>
+            </div>
+        </section>
+
+        <section class="goodbye section" id="goodbye">
+            <div class="section-inner reveal">
+                <span class="eyebrow">05 — THE END (ALREADY?)</span>
+                <h2>Okay, that's all,<br><em>Malayali!</em></h2>
+                <p>You reached the end! Thanks for exploring my little corner of the internet.</p>
+                <button class="primary-button" id="replayButton">EXPERIENCE IT AGAIN ↻</button>
+                <div class="goodbye-flower">✿</div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <span>MADE WITH ♡ AND A LITTLE CODE</span>
+        <span>THAT'S A WRAP. ✦</span>
+    </footer>
+
+    <div class="celebration-overlay" id="celebrationOverlay" hidden>
+        <div class="celebration-box">
+            <div class="celebration-tick">✓</div>
+            <span class="eyebrow">WELL, LOOK AT YOU!</span>
+            <h2 id="celebrationTitle">YAYYYYY!</h2>
+            <p id="celebrationMessage">You got it right!</p>
+            <button class="primary-button" id="celebrationNext">NEXT ↗</button>
+        </div>
+    </div>
+
+    <script src="js/animations.js"></script>
+    <script src="js/quiz.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
